@@ -54,7 +54,6 @@ public class MainView {
             .label { -fx-text-fill: #172942; }
             .title { -fx-font-size: 23px; -fx-font-weight: bold; }
             .hint { -fx-text-fill: #50647e; -fx-font-size: 13px; }
-            .credit { -fx-text-fill: #62758b; -fx-font-size: 11px; }
             .button, .toggle-button { -fx-background-color: #ffffffa8; -fx-text-fill: #27415c;
                 -fx-padding: 9 15; -fx-background-radius: 12; -fx-cursor: hand; }
             .button:hover, .toggle-button:hover { -fx-background-color: #dce6f5; }
@@ -184,7 +183,7 @@ public class MainView {
                 label("画质设置在下次开始投屏时生效。", "hint"), new HBox(8, export, logs)));
         options.setAnimated(false);
         options.setExpanded(false);
-        root.setBottom(new VBox(8, options, label("鸿蒙折叠屏 Mac 非官方优化版  ·  原作 taxiao（他晓）v1.0.3", "credit")));
+        root.setBottom(options);
     }
 
     private static Label label(String text, String style) {
