@@ -1,0 +1,8 @@
+.DS_Store
+.idea/
+target/
+*.log
+*.app/
+*.dmg
+src/main/resources/hdc/
+src/main/resources/lib/
